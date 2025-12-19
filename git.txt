@@ -1,0 +1,28 @@
+Git- version control system is a tool that helps to track changes in code. Git is a version control system.
+*it is popular
+*free & open source
+*fast
+GitHub - Website that allows developers to store and manage their code using git.
+Repository-Folders of work we have done.
+Terms:-
+1.Clone- Cloning a repository on your local machine.
+2.Status- Displays the state of the code status.
+3.Untracked- New files that get does not yet tracked.
+4.Staged-File is ready to be committed.
+5.Unmodified-Unchanged files.
+6.Add-Adds new or changed files in your working directory to the git staging area.
+git add<file name>
+7.Commit-It is the record of change.
+git commit -m "message"
+8.Push command-Upload local repo content  to remote repo.
+git push origin main
+9.Init command-Used to create a new git repo.
+git init
+git remote add origin<link>
+git remote -v (to verify remote)
+git branch (to check branch)
+git branch -M main(to remote branch)
+git push origin main
+10.PULL request- It lets you tell others about changes you have pushed to a branch in a repo on GitHub.
+11.Pull command- Used to fetch and download content from a remote repo and immediately update the local repo to match the content git pull origin main.
+
